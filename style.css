@@ -17,7 +17,7 @@ body {
 
 .card {
     width: clamp(15rem, 80%, 35rem);
-    flex: 0 0 25rem;
+    flex: 0 0 24rem;
     display: flex;
     flex-direction: row;
     gap: 0.8rem;
